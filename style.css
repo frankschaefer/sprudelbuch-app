@@ -1,0 +1,40 @@
+/* Farben der App „Wasserlinie“: Petrol heißt baden, Weinrot heißt noch nicht. */
+:root {
+  --paper: #f4f8f8;
+  --ink: #14262b;
+  --muted: #56686d;
+  --petrol: #0d6b7e;
+  --wein: #7b1f4a;
+  --rule: #d3e0e2;
+  --ph-a: #e8c93a; --ph-b: #ef8a3c; --ph-c: #d9434f; --ph-d: #8e1d7d;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --paper: #0f1a1d; --ink: #e5eef0; --muted: #9db1b6; --petrol: #4db0bc; --wein: #e06a9c; --rule: #26383d; }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.6 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; }
+main { max-width: 40rem; margin: 0 auto; padding: 2.5rem 1rem 4rem; }
+
+header { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem; }
+header img { width: 64px; height: 64px; border-radius: 14px; flex: none; }
+header .name { font: 700 1.6rem/1.1 system-ui, -apple-system, sans-serif; letter-spacing: -0.01em; }
+header .sub { color: var(--muted); font-size: 0.95rem; }
+
+/* Die Messlatte der App: pH in Phenolrot, die Klammer markiert das Sollband 7,0 bis 7,4. */
+.latte { position: relative; height: 12px; margin: 0 0 2.6rem; border-radius: 2px;
+  background: linear-gradient(90deg, var(--ph-a), var(--ph-b) 45%, var(--ph-c) 70%, var(--ph-d)); }
+.latte::before { content: ""; position: absolute; left: 30%; width: 22%; top: 18px; height: 8px;
+  border: 2px solid var(--muted); border-top: 0; }
+.latte::after { content: ""; position: absolute; left: 47%; top: -5px; width: 3px; height: 22px; background: var(--ink); }
+
+h1 { font: 700 1.9rem/1.2 system-ui, -apple-system, sans-serif; margin: 0 0 .5rem; }
+h2 { font: 700 1.15rem/1.3 system-ui, -apple-system, sans-serif; margin: 2.2rem 0 .4rem; }
+p, li { margin: .5rem 0; }
+ul { padding-left: 1.2rem; }
+a { color: var(--petrol); text-underline-offset: 3px; }
+a:focus-visible { outline: 3px solid var(--wein); outline-offset: 2px; border-radius: 2px; }
+.mail { font-size: 1.15rem; font-weight: 600; word-break: break-all; }
+.lang { float: right; font: 600 .9rem system-ui, sans-serif; margin-top: .3rem; }
+footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--rule); color: var(--muted); font-size: .9rem; }
+footer a { color: inherit; }

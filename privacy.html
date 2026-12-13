@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sprudelbuch, Privacy</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="icon.png">
+</head>
+<body>
+<main>
+<a class="lang" href="de/datenschutz.html" hreflang="de">Deutsch</a>
+<header><img src="icon.png" alt=""><div><div class="name">Sprudelbuch</div><div class="sub">Operating log for the hot tub</div></div></header>
+<div class="latte" aria-hidden="true"></div>
+<h1>Privacy policy</h1>
+<p>Last updated: 13 December 2026</p>
+
+<h2>In short</h2>
+<p>Sprudelbuch is an operating log for a hot tub. The app stores what you enter on the Sprudelbuch server, which I run on Cloudflare. It shows no ads, uses no analytics or tracking services and sells no data.</p>
+
+<h2>Who is responsible</h2>
+<p>Frank Schäfer<br>Email: <a href="mailto:frank_hermann_schaefer@hotmail.com">frank_hermann_schaefer@hotmail.com</a></p>
+
+<h2>Access</h2>
+<p>The app only works with access made up of a server address and a token, which I issue. The app keeps the token in your device's keychain and the server address in its settings. Under Settings, “Remove token from this device”, you delete it again. Today the app keeps one shared log for one tub: everyone with access sees all entries of that tub.</p>
+
+<h2>What the app sends and stores</h2>
+<ul>
+<li>Readings such as chlorine, pH value and alkalinity, with date, time and test device</li>
+<li>Doses, events such as filter or water changes, and your notes</li>
+<li>Baths with the number of people and the duration, without names</li>
+<li>Stock, purchases and prices, if you use the stock feature</li>
+<li>Photos you attach to an entry</li>
+</ul>
+<p>All transfers are encrypted with HTTPS. Entries stay stored until they are deleted. You delete single entries with their photos in the app under History.</p>
+
+<h2>Photos</h2>
+<p>You take photos with the camera or pick them in the iOS photo picker. The app receives only these images and gets no access to your library. Before uploading, it scales each photo down to at most 1280 pixels and removes the metadata, including the location. The app reads values and time from a test device display on the device with the iOS text recognition. Nothing is sent for that.</p>
+
+<h2>Server on Cloudflare</h2>
+<p>The Sprudelbuch server runs as a Cloudflare Worker, and the entries are stored in a Cloudflare D1 database (Cloudflare, Inc., USA). Cloudflare also processes technically necessary data such as your IP address, see the <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare privacy policy</a>.</p>
+
+<h2>Other services on the server</h2>
+<p>Every hour the server fetches the values of a probe in the tub through the interface of its maker Ondilo (France). I also enter values through Claude, the AI assistant by Anthropic, which accesses the server for that. Both concern the log of the tub, not your device.</p>
+
+<h2>Apple and TestFlight</h2>
+<p>The app is distributed through Apple's TestFlight and App Store. Apple processes data for this under its own responsibility, see the <a href="https://www.apple.com/legal/privacy/">Apple privacy policy</a>. For testers, Apple shares your name and email address from the invitation with me, along with crash reports, device and iOS version, and feedback you send with screenshots. If you agreed in iOS to share analytics with app developers, I also receive anonymous crash and usage statistics.</p>
+
+<h2>This website</h2>
+<p>These pages are hosted on GitHub Pages (GitHub Inc., USA). When you visit, GitHub processes technically necessary data such as your IP address to deliver the pages and protect them from abuse, see the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub privacy statement</a>. I use no cookies and no analytics tools.</p>
+
+<h2>Contact by email</h2>
+<p>If you write to me, I use your address and message only to reply, and delete them once the matter is settled.</p>
+
+<h2>Your rights</h2>
+<p>Under the GDPR you have the right of access, rectification, erasure, restriction of processing, data portability and objection. You can also lodge a complaint with a data protection authority. An email to the address above is enough, also if you want all your entries deleted.</p>
+<footer><a href="index.html">Help</a> · <a href="privacy.html">Privacy</a></footer>
+</main>
+</body>
+</html>
